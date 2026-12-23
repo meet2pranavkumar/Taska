@@ -33,3 +33,4 @@ const standalone = html
       '</script>',
   )
 writeFileSync('Taska.html', standalone)
+writeFileSync('Taska-iPhone.html', standalone)
