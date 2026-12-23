@@ -2,7 +2,8 @@
   <img src="public/192.png" width="80" alt="Taska icon">
   <h1>Taska</h1>
   <p>Plan your studies, keep your resources together and track everyday spending.</p>
-  <p><a href="https://github.com/meet2pranavkumar/Taska/releases/latest/download/Taska-Windows-x64.zip"><strong>Download for Windows x64</strong></a> · <a href="#try-the-tour">Interactive tour</a> · <a href="#build-and-verify">Build from source</a> · <a href="mobile/README.md">Mobile guide</a></p>
+  <p><a href="https://github.com/meet2pranavkumar/Taska/releases/latest/download/Taska-Windows-x64.zip"><strong>Download for Windows x64</strong></a> · <a href="https://github.com/meet2pranavkumar/Taska/releases/download/android-v1.1.1/Taska-Android.apk"><strong>Download for Android (APK)</strong></a></p>
+  <p><a href="#try-the-tour">Interactive tour</a> · <a href="#build-and-verify">Build from source</a> · <a href="mobile/README.md">Mobile guide</a></p>
 </div>
 
 Taska runs locally without a sign-in. Save a lesson, schedule time to study it, then see how much time you spent and what you finished. The Money section keeps a separate record of your accounts, purchases and monthly budgets.
@@ -10,6 +11,12 @@ Taska runs locally without a sign-in. Save a lesson, schedule time to study it, 
 - **Original idea and development** — Taska is my original idea, and I built it through vibe coding with AI assistance. — [Pranav Kumar](https://github.com/meet2pranavkumar)
 
 ![Taska dashboard showing example learning spaces, tasks and resources](docs/dashboard.png)
+
+## Get started on Android
+
+1. On a phone running Android 8.0 or newer with an up-to-date Android System WebView, [download Taska 1.1.1 for Android](https://github.com/meet2pranavkumar/Taska/releases/download/android-v1.1.1/Taska-Android.apk).
+2. Open **Files → Downloads → Taska-Android.apk** and follow the installer. This signed APK is distributed outside Google Play. Android may ask for permission to install apps from Files.
+3. Open Taska. Your records stay on the phone. To move existing data from another device, see [Storage and backup](#storage-and-backup).
 
 ## Get started on Windows
 
