@@ -1,0 +1,918 @@
+.install-guide {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--tint);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.install-guide p {
+  font-weight: 450;
+}
+.install-guide strong {
+  font-size: 16px;
+}
+.route {
+  display: contents;
+}
+.quote {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #605681;
+  margin: -10px 0 -12px;
+  line-height: 1.4;
+}
+.quote > svg {
+  color: var(--brand);
+  margin: 0 7px 0 1px;
+}
+.quote q {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 540;
+}
+.quote button {
+  color: #79748d;
+}
+.phone-tabs {
+  display: none;
+}
+.money {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-variant-numeric: tabular-nums;
+}
+.range,
+.range label,
+.totals span,
+.account,
+.record,
+.breakdown > div,
+.amount-field,
+.directions {
+  display: flex;
+  align-items: center;
+}
+.range {
+  border: 1px solid var(--stroke);
+  padding: 3px;
+  background: white;
+  border-radius: 12px;
+}
+.range label {
+  flex-direction: row;
+  justify-content: center;
+  min-width: 151px;
+  position: relative;
+  font-weight: 620;
+  cursor: pointer;
+  height: 34px;
+  color: #494767;
+}
+.range input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.range input::-webkit-calendar-picker-indicator {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.range label:focus-within {
+  outline: 2px solid #9684fa;
+  border-radius: 8px;
+}
+.money .overview {
+  display: grid;
+  grid-template-columns: 1.26fr 1fr;
+  gap: 20px;
+}
+.balance {
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  background:
+    radial-gradient(ellipse at 82% 10%, #9f8bff88, transparent 49%),
+    linear-gradient(115deg, #4a39b5 0%, #6b52df 62%, #8166f5);
+  color: white;
+  border-radius: 18px;
+  padding: 21px 27px 24px;
+  min-height: 222px;
+  justify-content: center;
+}
+.balance:before,
+.balance:after {
+  position: absolute;
+  content: '';
+  inset: auto -12% 19% auto;
+  width: 48%;
+  height: 125%;
+  transform: rotate(-34deg);
+  border-radius: 50%;
+  background: repeating-radial-gradient(ellipse, transparent 0 calc(3% - 1px), #fff2 3% 3.3%);
+  z-index: -1;
+  mask-image: linear-gradient(85deg, transparent 24%, black 65%, transparent);
+}
+.balance:after {
+  transform: rotate(22deg);
+  right: 0%;
+  top: -36%;
+  opacity: 0.58;
+}
+.balance .inline {
+  color: #f2efff;
+  font-weight: 550;
+}
+.balance button.icon {
+  color: #ece9ff;
+}
+.balance button.icon:hover {
+  background: #ffffff18;
+}
+.balance > strong {
+  font-size: clamp(31px, 3vw, 44px);
+  letter-spacing: -0.045em;
+  line-height: 1.17;
+  margin: 5px 0 21px;
+  overflow-wrap: anywhere;
+}
+.totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 1px solid #ffffff42;
+}
+.totals span {
+  gap: 5px;
+  color: #f2eeff;
+  font-size: 13px;
+}
+.totals span svg {
+  background: #d9fff0;
+  border-radius: 50%;
+  color: #00745e;
+  padding: 1px;
+}
+.totals > div + div span svg {
+  background: #ffe3da;
+  color: #b34623;
+}
+.totals b {
+  display: block;
+  margin-top: 5px;
+  font-size: 19px;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+.first {
+  align-items: flex-start;
+  padding: clamp(24px, 4vw, 46px);
+  gap: 16px;
+}
+.first h2 {
+  font-size: clamp(23px, 2.1vw, 30px);
+  max-width: 520px;
+}
+.first p {
+  color: #f3f1ff;
+  max-width: min(70%, 470px);
+  font-size: 15px;
+}
+.first button {
+  color: #4b36ba;
+  margin-top: 4px;
+}
+.money .blank {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 11px;
+  min-height: 105px;
+  color: var(--muted);
+  font-size: 13px;
+  flex: 1;
+}
+.blank svg {
+  color: #9186db;
+}
+.spending {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.spending .section .text {
+  white-space: nowrap;
+}
+.limit .split {
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.limit .bar {
+  margin: 8px 0;
+}
+.breakdown {
+  max-height: 124px;
+  overflow: auto;
+  padding-right: 5px;
+}
+.breakdown > div {
+  font-size: 13px;
+  margin: 8px 0;
+  color: #61617a;
+  gap: 8px;
+}
+.breakdown > div > span:first-child {
+  flex: 1;
+}
+.breakdown b {
+  min-width: 84px;
+  text-align: right;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.account-grid {
+  display: grid;
+  gap: 13px;
+  margin-top: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(284px, 100%), 1fr));
+}
+.account {
+  position: relative;
+}
+.account.active {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.account button:first-child {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  justify-content: start;
+  text-align: left;
+  gap: 10px 13px;
+  padding: 17px;
+  width: 100%;
+  min-width: 0;
+  border-radius: inherit;
+}
+.account button:first-child:hover {
+  background: #7565ef06;
+}
+.account .spaceicon {
+  width: 42px;
+  height: 42px;
+}
+.account strong,
+.account small,
+.record strong,
+.record small {
+  display: block;
+}
+.account strong {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+  padding-right: 30px;
+}
+.account small,
+.record small {
+  margin-top: 3px;
+}
+.account b {
+  font-size: 22px;
+  letter-spacing: -0.03em;
+  grid-column: 1/-1;
+  overflow-wrap: anywhere;
+}
+.account .icon {
+  position: absolute;
+  top: 10px;
+  right: 11px;
+}
+.ledger .tools {
+  margin: 13px 0;
+}
+.ledger .tools select {
+  max-width: 200px;
+}
+.ledger .tools .filter {
+  min-width: 180px;
+}
+.record {
+  text-align: left;
+  padding: 14px 0;
+  gap: 14px;
+  width: 100%;
+  justify-content: flex-start;
+  border-top: 1px solid #eeeef5;
+}
+.record:hover {
+  background: #fafaff;
+}
+.record-name {
+  flex: 1;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.type-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: var(--soft);
+  color: var(--tone);
+}
+.Debit {
+  --tone: #c04457;
+  --soft: #ffeff0;
+}
+.Credit {
+  --tone: #078466;
+  --soft: #e3f9ee;
+}
+.Transfer {
+  --tone: #6250d6;
+  --soft: #efedff;
+}
+.record-amount {
+  min-width: 25%;
+  max-width: 44%;
+  text-align: right;
+  overflow-wrap: anywhere;
+  color: var(--tone);
+}
+.record b {
+  font-size: 15px;
+}
+.category {
+  color: #696983;
+  font-size: 13px;
+  font-weight: 500;
+}
+.directions {
+  background: var(--canvas);
+  padding: 4px;
+  gap: 4px;
+  border-radius: 12px;
+}
+.directions button {
+  flex: 1;
+  padding: 10px 4px;
+  border-radius: 9px;
+  color: #6d6c85;
+  gap: 4px;
+}
+.directions button[aria-pressed='true'] {
+  color: var(--tone);
+  background: var(--soft);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tone) 19%, transparent);
+}
+.amount-field {
+  position: relative;
+}
+.amount-field span {
+  position: absolute;
+  left: 14px;
+  font-weight: 700;
+  color: var(--brand);
+}
+.amount-field input:not([type='checkbox']) {
+  font-size: 23px;
+  padding-left: 58px;
+  font-weight: 680;
+}
+#money-action:empty {
+  display: none;
+}
+@media (max-width: 1150px) {
+  .ledger .tools {
+    gap: 8px;
+  }
+  .ledger .tools select {
+    max-width: 156px;
+  }
+  .spending .section {
+    flex-wrap: wrap;
+  }
+  .money .overview {
+    gap: 14px;
+    grid-template-columns: 1.1fr 1fr;
+  }
+}
+@media (max-width: 980px) {
+  body:has(.shade) {
+    overflow: hidden;
+  }
+  .phone-tabs {
+    display: flex;
+    position: fixed;
+    inset: auto 0 0;
+    flex-direction: row;
+    z-index: 3;
+    align-items: center;
+    justify-content: space-around;
+    background: white;
+    border-top: 1px solid var(--stroke);
+    box-shadow: 0 -4px 18px #23234108;
+    padding: 5px env(safe-area-inset-right) calc(6px + env(safe-area-inset-bottom))
+      env(safe-area-inset-left);
+    gap: 0;
+  }
+  .phone-tabs button {
+    flex: 1;
+    min-height: 51px;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 11.5px;
+    color: #676a80;
+    position: relative;
+    font-weight: 580;
+  }
+  .phone-tabs button[aria-current] {
+    color: var(--brand);
+    font-weight: 720;
+  }
+  .phone-tabs button[aria-current]:before {
+    content: '';
+    position: absolute;
+    inset: 0 auto auto;
+    width: 49px;
+    height: 29px;
+    border-radius: 19px;
+    background: var(--tint);
+    z-index: -1;
+  }
+  .mobile.icon,
+  .icon,
+  .search {
+    width: 42px;
+    height: 42px;
+  }
+  .primary,
+  .outline,
+  .tools select,
+  input:not([type='checkbox']) {
+    min-height: 44px;
+  }
+  .text {
+    min-height: 40px;
+  }
+  .top {
+    position: sticky;
+    top: 0;
+    padding-top: env(safe-area-inset-top);
+    height: calc(66px + env(safe-area-inset-top));
+    z-index: 3;
+  }
+  aside {
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .content {
+    padding-bottom: calc(93px + env(safe-area-inset-bottom));
+  }
+  .toast {
+    bottom: calc(78px + env(safe-area-inset-bottom));
+  }
+  .check {
+    width: 24px;
+    height: 24px;
+    position: relative;
+  }
+  .check:after {
+    content: '';
+    position: absolute;
+    inset: -10px;
+  }
+  .task {
+    gap: 14px;
+  }
+  .pinned button:not(.icon),
+  .popup button {
+    min-height: 44px;
+  }
+  .popup {
+    z-index: 3;
+  }
+  .quote {
+    margin: -10px 0 -11px;
+  }
+  .quote q {
+    font-size: 13px;
+  }
+  dialog {
+    max-height: 92dvh;
+  }
+  dialog label.inline {
+    min-height: 36px;
+  }
+  dialog footer {
+    position: sticky;
+    bottom: -20px;
+    margin: 0 -6px;
+    padding: 12px 6px;
+    background: white;
+    z-index: 1;
+  }
+  dialog :is(input, select, textarea) {
+    scroll-margin-block: 86px;
+  }
+  .days button {
+    min-height: 60px;
+  }
+  .task small {
+    flex-shrink: 1;
+  }
+  .actions .text {
+    white-space: nowrap;
+  }
+  .tools .text {
+    max-width: 100%;
+  }
+}
+@media (max-width: 740px) {
+  .money {
+    gap: 18px;
+  }
+  .money .overview {
+    grid-template-columns: 1fr;
+  }
+  .money > .section h1 {
+    font-size: 26px;
+  }
+  .balance {
+    padding: 17px 20px 20px;
+    min-height: 190px;
+  }
+  .first p {
+    max-width: 100%;
+    font-size: 14px;
+  }
+  .account-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 6px;
+  }
+  .account button:first-child {
+    grid-template-columns: 36px minmax(0, 1fr) minmax(0, auto);
+    padding: 12px 49px 12px 13px;
+    gap: 9px;
+  }
+  .account b {
+    font-size: 16px;
+    grid-column: auto;
+    text-align: right;
+  }
+  .account strong {
+    padding: 0;
+    font-size: 14px;
+  }
+  .account .spaceicon {
+    width: 36px;
+    height: 36px;
+  }
+  .account .icon {
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .ledger .tools .filter {
+    flex: 1 1 100%;
+  }
+  .ledger .tools select {
+    flex: 1 1 39%;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 14px;
+  }
+  .record {
+    gap: 10px;
+  }
+  .category {
+    display: none;
+  }
+  .record-name small,
+  .record-amount small {
+    font-size: 11.5px;
+  }
+  .record b {
+    font-size: 14px;
+  }
+  .spending {
+    gap: 4px;
+  }
+  .spending .section {
+    margin-bottom: 0;
+  }
+  .money .blank {
+    min-height: 80px;
+  }
+  .range label {
+    font-size: 13px;
+    min-width: 123px;
+  }
+  .range .icon {
+    width: 35px;
+  }
+  .range {
+    padding: 0;
+  }
+  .totals b {
+    font-size: 17px;
+  }
+  .list .section,
+  .section {
+    flex-wrap: wrap;
+  }
+  .quote > svg {
+    margin-right: 5px;
+  }
+  .quote {
+    gap: 1px;
+    margin: -8px 0 -7px;
+  }
+  .top {
+    gap: 3px;
+    padding-inline: 9px;
+  }
+  .actions {
+    gap: 5px;
+  }
+  .actions:has(.text) .primary {
+    font-size: 0;
+    gap: 0;
+    width: 44px;
+    padding: 0;
+  }
+  .actions:has(.text) .primary svg {
+    width: 22px;
+    height: 22px;
+  }
+  .content {
+    gap: 17px;
+  }
+  .route:has(.hero) {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+  }
+  .route:has(.hero) .columns {
+    display: contents;
+  }
+  .route:has(.hero) .columns > section:first-child {
+    order: 1;
+  }
+  .route:has(.hero) > section {
+    order: 2;
+  }
+  .route:has(.hero) .columns > section:last-child {
+    order: 3;
+  }
+  .route:has(.hero) .grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 5px;
+    gap: 12px;
+  }
+  .route:has(.hero) .card {
+    flex: 0 0 min(86%, 310px);
+    scroll-snap-align: start;
+  }
+  .route:has(.hero) .card:only-child {
+    flex-basis: 100%;
+  }
+  .route:has(.hero) .card:has(.popup) {
+    margin-bottom: 115px;
+  }
+  .cardmain {
+    padding: 15px;
+  }
+  .rowbody > small {
+    max-width: 35%;
+    white-space: normal;
+    text-align: right;
+  }
+  .rowbody strong {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .tools .outline {
+    min-width: 0;
+  }
+  .tools .filter {
+    min-width: 0;
+  }
+  .section + .grid {
+    margin-top: 8px;
+  }
+  .hero button {
+    min-height: 42px;
+  }
+  .spacehead .inline h1 {
+    font-size: 21px;
+  }
+  .spacehead {
+    padding: 15px;
+  }
+  .chart small {
+    font-size: 10px;
+    letter-spacing: -0.04em;
+  }
+  dialog:not(.lightbox) {
+    width: min(100%, 560px);
+    margin: auto auto 0;
+    max-height: calc(100dvh - 12px - env(safe-area-inset-top));
+    border-radius: 19px 19px 0 0;
+    padding-bottom: calc(18px + env(safe-area-inset-bottom));
+    overscroll-behavior: contain;
+  }
+  dialog header {
+    padding: 10px 0;
+    margin-bottom: 14px;
+  }
+  dialog footer {
+    bottom: calc(-18px - env(safe-area-inset-bottom));
+    padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  }
+  .directions button {
+    font-size: 13px;
+    min-height: 43px;
+  }
+  .directions button svg {
+    width: 15px;
+  }
+  .money-dialog .pair {
+    gap: 10px;
+  }
+}
+@media (max-width: 370px) {
+  .top {
+    padding-inline: 5px;
+    gap: 0;
+  }
+  .actions {
+    gap: 2px;
+  }
+  .quote q {
+    font-size: 12.5px;
+  }
+  .quote > svg {
+    display: none;
+  }
+  .money > .section h1 {
+    font-size: 22px;
+  }
+  .range label {
+    min-width: 108px;
+    font-size: 12px;
+  }
+  .range label svg {
+    display: none;
+  }
+  .range .icon {
+    width: 31px;
+  }
+  .totals b {
+    font-size: 15px;
+  }
+  .directions button svg {
+    display: none;
+  }
+  .money-dialog .pair {
+    grid-template-columns: 1fr;
+  }
+  .ledger .tools .outline {
+    padding-inline: 12px;
+  }
+  .record .type-icon {
+    width: 30px;
+    height: 32px;
+  }
+  .record-amount small {
+    font-size: 10px;
+  }
+  .task small {
+    font-size: 10px;
+  }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .top {
+    position: relative;
+  }
+  .phone-tabs {
+    position: static;
+  }
+  .content {
+    padding-bottom: 18px;
+  }
+  dialog footer,
+  dialog header {
+    position: static;
+  }
+}
+@media print {
+  .phone-tabs,
+  .quote {
+    display: none;
+  }
+}
+.filter input[type='search'] {
+  padding-left: 39px;
+}
+.record .category-phone {
+  display: none;
+}
+.filtered {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 9px 12px;
+  margin: 0 0 8px;
+  border-radius: 11px;
+  background: var(--canvas);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.filtered span:first-child {
+  font-weight: 650;
+  margin-right: auto;
+}
+.filtered .text {
+  font-size: 13px;
+}
+@media (max-width: 740px) {
+  .record .category-phone {
+    display: block;
+  }
+  .filtered {
+    font-size: 12px;
+    gap: 5px 12px;
+  }
+  .filtered span:first-child {
+    width: 100%;
+  }
+  .filtered button {
+    margin-left: auto;
+  }
+  .record-name,
+  .record-amount,
+  .account button:first-child > span {
+    min-width: 0;
+  }
+  .tools select {
+    font-size: 14px;
+  }
+  .range input[type='month'] {
+    min-height: 0;
+    height: 100%;
+    padding: 0;
+  }
+}
+@media (max-width: 380px) {
+  .actions .primary {
+    padding-inline: 10px;
+    font-size: 12px;
+    gap: 6px;
+  }
+  .money .range label {
+    min-width: 116px;
+  }
+  .account button:first-child {
+    grid-template-columns: 32px minmax(0, 1fr) minmax(0, 40%);
+    gap: 8px;
+  }
+  .account strong {
+    font-size: 13px;
+  }
+  .account b {
+    font-size: 14px;
+  }
+  .totals span {
+    font-size: 12px;
+  }
+  .money .list,
+  .money .balance {
+    padding-inline: 13px;
+  }
+}
+@media (max-width: 980px) and (orientation: portrait) {
+  html {
+    scroll-padding: 80px 0 90px;
+  }
+}

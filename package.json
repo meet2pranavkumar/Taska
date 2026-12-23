@@ -1,0 +1,30 @@
+{
+  "name": "taska-learning",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node portable.mjs",
+    "start": "node server.mjs",
+    "test": "node --experimental-strip-types --test tests/logic.test.mjs",
+    "test:browser": "node tests/browser.mjs && node tests/reminders.mjs && node tests/money.mjs && node tests/mobile.mjs && node tests/upgrade.mjs && node tests/phone-shell.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.2.5",
+    "dexie": "^4.2.1",
+    "dexie-react-hooks": "^4.2.0",
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "playwright-core": "^1.57.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}
